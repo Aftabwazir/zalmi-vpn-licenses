@@ -1,0 +1,9 @@
+OpenConnect native library
+Copyright (C) OpenConnect contributors; JNI binding copyright (C) 2013 Kevin Cernekee.
+License: GNU Lesser General Public License, version 2.1. See LGPL-2.1.txt.
+Source: https://gitlab.com/openconnect/openconnect
+Version: 9.21 with the upstream changes of revision 70d1e79d1e55849dfc71dcc199b1edb535b547e4.
+Statically linked: GnuTLS 3.8.14, Nettle 4.0, GMP 6.3.0, Libtasn1 4.21.0, libxml2 2.15.4, LZ4 1.11.1.
+Build recipe: native-build/build-openconnect.sh in this project's source.
+Both ARM builds keep the JNI entry points and use 16 KB pages.
+Changed in December 2026: nullability annotations were added to the Java binding LibOpenConnect.java.

@@ -1,0 +1,5 @@
+OpenVPN 3 core library, used unmodified under the Mozilla Public License 2.0. See MPL-2.0.txt.
+Copyright (C) OpenVPN Inc.
+Source: https://github.com/OpenVPN/openvpn3/tree/ec2e6b347a57d2974f75b36c8483a18a78093979
+Statically linked: OpenSSL 4.1.0 (Apache-2.0), LZ4 1.9.4 (BSD-2-Clause), Asio 1.38.2 (BSL-1.0), fmt 12.2.0 (MIT).
+Built without LZO. Android NDK 30.0.16248370, API 29, 16 KB pages, arm64-v8a and armeabi-v7a.

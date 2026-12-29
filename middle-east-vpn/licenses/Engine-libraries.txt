@@ -857,7 +857,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ======================================================================
-github.com/metacubex/hkdf, github.com/metacubex/hpke, github.com/metacubex/mlkem, golang.org/x/crypto, golang.org/x/crypto/x509roots/fallback, golang.org/x/mobile, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text
+Go standard library and runtime, github.com/metacubex/hkdf, github.com/metacubex/hpke, github.com/metacubex/mlkem, golang.org/x/crypto, golang.org/x/crypto/x509roots/fallback, golang.org/x/mobile, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text
 ======================================================================
 Copyright 2009 The Go Authors.
 
@@ -8499,6 +8499,6 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ======================================================================
-github.com/libp2p/go-nat, github.com/pires/go-proxyproto, github.com/vishvananda/netlink, github.com/vishvananda/netns, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, rocksdb, gopkg.in/yaml.v2, openssl, blake3, ring, rpassword, rtoolbox, ryu, sync_wrapper, sendfd
+Rust standard library, addr2line, gimli, object, rustc-demangle, github.com/libp2p/go-nat, github.com/pires/go-proxyproto, github.com/vishvananda/netlink, github.com/vishvananda/netns, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, rocksdb, gopkg.in/yaml.v2, openssl, blake3, ring, rpassword, rtoolbox, ryu, sync_wrapper, sendfd
 ======================================================================
 Apache License, Version 2.0. The full text is in Apache-2.0.txt.
